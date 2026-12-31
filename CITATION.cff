@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you refer to this notebook, please cite it as below."
+title: "CALD aged care research notebook"
+type: software
+authors:
+  - family-names: "Sun"
+    given-names: "Joon"
+version: 0.1.0
+date-released: 2026-12-31
+license: MIT
+repository-code: "https://github.com/JQdataboy/cald-aged-care-research"
