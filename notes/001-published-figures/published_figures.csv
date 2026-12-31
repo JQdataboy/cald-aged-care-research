@@ -1,0 +1,6 @@
+id,measure,group,value_pct,reference_date,source
+care_need_lang_other,"Not mobile (AN-ACC Class 9-13), permanent residential care","Preferred language other than English",49,2025-06-30,AIHW GEN People's care needs in aged care
+care_need_lang_english,"Not mobile (AN-ACC Class 9-13), permanent residential care","Preferred language English",42,2025-06-30,AIHW GEN People's care needs in aged care
+care_need_cob_nes,"Not mobile (AN-ACC Class 9-13), permanent residential care","Born in a non-English-speaking country",45,2025-06-30,AIHW GEN People's care needs in aged care
+care_need_cob_aus,"Not mobile (AN-ACC Class 9-13), permanent residential care","Born in Australia",42,2025-06-30,AIHW GEN People's care needs in aged care
+care_need_cob_mes,"Not mobile (AN-ACC Class 9-13), permanent residential care","Born in another main-English-speaking country",40,2025-06-30,AIHW GEN People's care needs in aged care
